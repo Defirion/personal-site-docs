@@ -31,3 +31,15 @@ Notes
 
 This documentation is derived from a setup checklist and is intended to be a living document — update DNS values and verification strings from the actual provider consoles (Spaceship, GitHub, Zoho) since some values are dynamic.
 
+Work in progress
+----------------
+
+This repository contains the checklist and configuration guidance produced during initial setup but it has not been fully tested end-to-end. After you perform the initial DNS and provider configuration, verify the following before treating this as a final reference:
+
+- DNS propagation for A/AAAA/CNAME and MX/TXT records (allow 24–48 hours).
+- GitHub Pages and HTTPS are active for both apex and www variants.
+- Zoho domain verification, MX delivery, DKIM signing, and SPF alignment.
+- DMARC reports (if enabled) for any unexpected sources.
+
+If you want, I can add a short verification script or a checklist-of-checks and help run the tests once you confirm the provider values are set.
+
