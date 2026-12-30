@@ -2,6 +2,8 @@
 
 Documentation on setting up a budget-friendly personal brand website with Spaceship, GitHub Pages and Zoho Mail.
 
+> **No longer maintained.** This is a rough guide from September 2025. Providers change their screens and values, so check every step against their own documentation.
+
 Overview
 --------
 
@@ -29,7 +31,7 @@ Files
 Notes
 -----
 
-This documentation is derived from a setup checklist and is intended to be a living document — update DNS values and verification strings from the actual provider consoles (Spaceship, GitHub, Zoho) since some values are dynamic.
+This documentation is derived from a setup checklist — take DNS values and verification strings from the actual provider consoles (Spaceship, GitHub, Zoho) since some values are dynamic.
 
 Status
 ------
