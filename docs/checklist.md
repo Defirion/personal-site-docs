@@ -122,14 +122,6 @@
 
 ## Phase 5: Email Configuration
 
-### 8. Zoho Email Setup
-- [ ] **Domain Verification in Zoho**
-  - Go to Zoho Mail admin panel
-  - Add your domain
-  - Choose verification method (TXT record recommended)
-  - Add the provided TXT record to your DNS
-  - Wait for verification (can take up to 48 hours)
-
 ### 8. Zoho Email Setup & User Management
 - [ ] **Domain Verification in Zoho**
   - Go to Zoho Mail admin panel

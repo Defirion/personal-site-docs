@@ -28,7 +28,7 @@ Also add your custom domain in the repository Settings > Pages so GitHub publish
 Zoho Mail
 ---------
 
-Required records to receive mail via Zoho:
+Required records to receive mail via Zoho. These are for accounts in Zoho's US region; the admin panel shows yours, for example `mx.zoho.eu` and `include:zohomail.eu` in the EU:
 
 - MX (priority 10): mx.zoho.com
 - MX (priority 20): mx2.zoho.com
